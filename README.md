@@ -1,7 +1,6 @@
 # adr-cli
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-adr-cli)](https://pypi.org/project/trysac-adr-cli/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-adr-cli)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u079-adr-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u079-adr-cli/actions/workflows/ci.yml)
 
 Create, list, link and supersede Architecture Decision Records in the adr-tools Markdown format, with exclusive creates and atomic updates.
@@ -12,10 +11,12 @@ Architecture Decision Records live as numbered Markdown files, but numbering, st
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-adr-cli
+pip install "git+https://github.com/Trysac/u079-adr-cli"
 # or
-uv add trysac-adr-cli
+uv add "git+https://github.com/Trysac/u079-adr-cli"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
